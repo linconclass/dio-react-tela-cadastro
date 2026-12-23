@@ -1,0 +1,8 @@
+{
+  "name": "DIO — Tela de Cadastro da Plataforma",
+  "description": "Tela de cadastro da plataforma DIO construída com React, TypeScript, React Hook Form e Axios para o desafio trilha-react-desafio-3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
